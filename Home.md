@@ -30,7 +30,7 @@ refac : 코드 리팩토링에 대한 커밋
 test : 테스트 코드 수정에 대한 커밋
 ```
 
-## 브랜치 및 PR 규칙
+### 브랜치 및 PR 규칙
 <image src="https://github.com/Docent-Inc/Docent-Android/assets/87323603/e1443c7a-18d8-439c-b94c-c4c26bf2a86e" width="50%" />
 
 | 브랜치 | 내용 |
